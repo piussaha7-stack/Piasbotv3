@@ -13,7 +13,7 @@
   "language": "en",
   "notesLanguage": "change language using ISO 639-1 code",
   "nickNameBot": "—͞𝑰𝒔𝒉𝒖𝒖⎯♡︎🎀ᡣ𐭩",
-  "prefix": "-",
+  "prefix": "!",
   "enableTypingIndicator": true,
   "notesTypingIndicator": "true = show 'is typing...' while the humanizer delay runs | false = skip the typing indicator but still wait delayMs. To reply with no delay at all, set humanizer.enable = false.",
   "humanizer": {
@@ -38,6 +38,7 @@
   },
   "adminBot": [
     "61595280220384"
+    "61596036985261"
   ],
   "reactUnsend": {
     "enable": true,
